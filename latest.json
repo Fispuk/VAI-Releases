@@ -1,6 +1,6 @@
 {
+  "checksums": "SHA256SUMS.txt",
   "tag": "v0.1.8",
-  "version": "0.1.8",
   "installer": "VAI-Setup-0.1.8.exe",
-  "checksums": "SHA256SUMS.txt"
+  "version": "0.1.8"
 }
